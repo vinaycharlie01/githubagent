@@ -1,0 +1,26 @@
+# IBM WatsonX Orchestrate Agent Development Kit
+ibm-watsonx-ai
+ibm-generative-ai
+langchain
+langchain-ibm
+langchain-community
+
+# GitHub Integration
+PyGithub
+gitpython
+
+# Utilities
+python-dotenv
+pydantic
+requests
+aiohttp
+
+# Code Analysis (optional)
+tree-sitter
+tree-sitter-python
+
+# Testing
+pytest
+pytest-asyncio
+
+
